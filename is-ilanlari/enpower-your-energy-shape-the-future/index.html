@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="tr" class="no-js">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="csrf-token" content="2ln1LHIAFSc3kyMeQJ3ujfWcuruiXAW3jSANi31A">
+    <title>ENPower Your Energy Shape The Future | Kapadokya Üniversitesi Kariyer</title>
+    <meta name="description" content="Who We Are The Path to the Future is with Enerjisa! Are you ready to empower it with us? We work in line with our vision of a sustainable energy world for...">
+    <link rel="canonical" href="/kariyer-onizleme-1/is-ilanlari/enpower-your-energy-shape-the-future">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Kapadokya Üniversitesi Kariyer">
+    <meta property="og:title" content="ENPower Your Energy Shape The Future">
+    <meta property="og:description" content="Who We Are The Path to the Future is with Enerjisa! Are you ready to empower it with us? We work in line with our vision of a sustainable energy world for...">
+    <meta property="og:url" content="/kariyer-onizleme-1/is-ilanlari/enpower-your-energy-shape-the-future">
+    <meta property="og:locale" content="tr_TR">
+            <meta property="og:image" content="/kariyer-onizleme-1/storage/uploads/2026/06/8105_20260520135456.jpg">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="theme-color" content="#080F1B">
+    <link rel="icon" href="/kariyer-onizleme-1/favicon.ico">
+    <script>document.documentElement.classList.replace('no-js', 'js');</script>
+        <link rel="preload" as="style" href="/kariyer-onizleme-1/build/assets/site-5019GHMx.css" /><link rel="stylesheet" href="/kariyer-onizleme-1/build/assets/site-5019GHMx.css" />    <script id="browser-logger-active">
+(function() {
+    const ENDPOINT = '/kariyer-onizleme-1/_boost/browser-logs';
+    const logQueue = [];
+    let flushTimeout = null;
+    const captureTypes = ["error","warning","info","log","debug","table"];
+
+    console.log('🔍 Browser logger active (MCP server detected). Posting to: ' + ENDPOINT);
+
+    // Store original console methods
+    const originalConsole = {
+        log: console.log,
+        debug: console.debug,
+        info: console.info,
+        error: console.error,
+        warn: console.warn,
+        table: console.table
+    };
+
+    // Walk own enumerable keys so JSON.stringify cannot auto-invoke a proxy fake toJSON (e.g. Livewire's `$wire`) and fire a real request.
+    function toSafeValue(value, seen) {
+        if (value === null || typeof value !== 'object') {
+            return value;
+        }
+        if (value instanceof Error) {
+            return { name: value.name, message: value.message, stack: value.stack };
+        }
+        // Date has no own enumerable keys, so the walk below would collapse it to {}.
+        if (value instanceof Date) {
+            return value.toISOString();
+        }
+        if (seen.has(value)) {
+            return '[Circular]';
+        }
+        seen.add(value);
+        if (Array.isArray(value)) {
+            return value.map((item) => toSafeValue(item, seen));
+        }
+        const plain = {};
+        for (const key of Object.keys(value)) {
+            if (key === 'toJSON') continue;
+            try {
+                plain[key] = toSafeValue(value[key], seen);
+            } catch (e) {
+                plain[key] = '[Unreadable]';
+            }
+        }
+        return plain;
+    }
+
+    // Helper to safely stringify values
+    function safeStringify(obj) {
+        return JSON.stringify(toSafeValue(obj, new WeakSet()));
+    }
+
+    // Normalize log type for consistency (e.g., 'warn' to 'warning')
+    function normalizeType(type) {
+        return type === 'warn' ? 'warning' : type;
+    }
+
+    // Determine if a log type should be captured based on configured levels
+    function shouldCapture(type) {
+        return captureTypes.includes(normalizeType(type));
+    }
+
+    // Batch and send logs
+    function flushLogs() {
+        if (logQueue.length === 0) return;
+
+        const batch = logQueue.splice(0, logQueue.length);
+
+        fetch(ENDPOINT, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            body: JSON.stringify({ logs: batch })
+        }).catch(err => {
+            // Silently fail to avoid infinite loops
+            originalConsole.error('Failed to send logs:', err);
+        });
+    }
+
+    // Debounced flush (100ms)
+    function scheduleFlush() {
+        if (flushTimeout) clearTimeout(flushTimeout);
+        flushTimeout = setTimeout(flushLogs, 100);
+    }
+
+    // Intercept console methods
+    ['log', 'debug', 'info', 'error', 'warn', 'table'].forEach(method => {
+        console[method] = function(...args) {
+            // Call original method
+            originalConsole[method].apply(console, args);
+
+            // Capture log data
+            try {
+                if (!shouldCapture(method)) {
+                    return;
+                }
+
+                logQueue.push({
+                    type: method,
+                    timestamp: new Date().toISOString(),
+                    data: args.map(arg => {
+                        try {
+                            return typeof arg === 'object' ? JSON.parse(safeStringify(arg)) : arg;
+                        } catch (e) {
+                            return String(arg);
+                        }
+                    }),
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            } catch (e) {
+                // Fail silently
+            }
+        };
+    });
+
+    // Global error handlers for uncaught errors
+    const originalOnError = window.onerror;
+    window.onerror = function boostErrorHandler(errorMsg, url, lineNumber, colNumber, error) {
+        try {
+            if (shouldCapture('error')) {
+                logQueue.push({
+                    type: 'uncaught_error',
+                    timestamp: new Date().toISOString(),
+                    data: [{
+                        message: errorMsg,
+                        filename: url,
+                        lineno: lineNumber,
+                        colno: colNumber,
+                        error: error ? {
+                            name: error.name,
+                            message: error.message,
+                            stack: error.stack
+                        } : null
+                    }],
+                    url: window.location.href,
+                    userAgent: navigator.userAgent
+                });
+
+                scheduleFlush();
+            }
+
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Call original handler if it exists
+        if (originalOnError && typeof originalOnError === 'function') {
+            return originalOnError(errorMsg, url, lineNumber, colNumber, error);
+        }
+
+        // Let the error continue to propagate
+        return false;
+    }
+    window.addEventListener('error', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'window_error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: event.message,
+                    filename: event.filename,
+                    lineno: event.lineno,
+                    colno: event.colno,
+                    error: event.error ? {
+                        name: event.error.name,
+                        message: event.error.message,
+                        stack: event.error.stack
+                    } : null
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the error continue to propagate
+        return false;
+    });
+    window.addEventListener('unhandledrejection', (event) => {
+        try {
+            if (!shouldCapture('error')) {
+                return false;
+            }
+
+            logQueue.push({
+                type: 'error',
+                timestamp: new Date().toISOString(),
+                data: [{
+                    message: 'Unhandled Promise Rejection',
+                    reason: toSafeValue(event.reason, new WeakSet())
+                }],
+                url: window.location.href,
+                userAgent: navigator.userAgent
+            });
+
+            scheduleFlush();
+        } catch (e) {
+            // Fail silently
+        }
+
+        // Let the rejection continue to propagate
+        return false;
+    });
+
+    // Flush on page unload
+    window.addEventListener('beforeunload', () => {
+        if (logQueue.length > 0) {
+            navigator.sendBeacon(ENDPOINT, JSON.stringify({ logs: logQueue }));
+        }
+    });
+})();
+</script>
+</head>
+<body class="">
+    <a class="v2-skip" href="#main">İçeriğe geç</a>
+
+    <header class="v2-header " data-header>
+    <div class="v2-container v2-header__bar">
+        <a href="/kariyer-onizleme-1" class="v2-brand" aria-label="Kapadokya Üniversitesi Kariyer Merkezi — Ana sayfa">
+            <img class="v2-brand__logo" src="/kariyer-onizleme-1/brand/kun-yatay-logo.png" alt="" width="119" height="34">
+            <span class="v2-brand__unit">Kariyer</span>
+        </a>
+
+        <nav class="v2-nav" aria-label="Ana menü">
+                                                                    <div class="v2-nav__item" data-nav-group>
+                        <button class="v2-nav__link " type="button" aria-expanded="false" aria-controls="v2Mega0" data-nav-toggle>
+                            Fırsatlar
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <div class="v2-mega" id="v2Mega0" hidden data-nav-panel>
+                            <div class="v2-container v2-mega__inner">
+                                <div>
+                                    <p class="v2-mega__title">Fırsatlar</p>
+                                                                            <p class="v2-mega__desc">İş ve staj ilanları, duyurular ve kamu fırsatları.</p>
+                                                                    </div>
+                                <ul class="v2-mega__links">
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/is-ilanlari"  >
+                                                <span>İş İlanları</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/staj-ilanlari"  >
+                                                <span>Staj İlanları</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/duyurular"  >
+                                                <span>Duyurular ve Fırsatlar</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi"  >
+                                                <span>Yetenek Kapısı</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                                                <div class="v2-nav__item">
+                        <a href="/kariyer-onizleme-1/kariyer-etkinlikleri" class="v2-nav__link"  >Etkinlikler</a>
+                    </div>
+                                                                                    <div class="v2-nav__item" data-nav-group>
+                        <button class="v2-nav__link " type="button" aria-expanded="false" aria-controls="v2Mega2" data-nav-toggle>
+                            Kariyer Rehberi
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <div class="v2-mega" id="v2Mega2" hidden data-nav-panel>
+                            <div class="v2-container v2-mega__inner">
+                                <div>
+                                    <p class="v2-mega__title">Kariyer Rehberi</p>
+                                                                            <p class="v2-mega__desc">Kariyer planlama adımları, bölüm rehberleri ve birebir danışmanlık.</p>
+                                                                    </div>
+                                <ul class="v2-mega__links">
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/kariyer-rehberi"  >
+                                                <span>Kariyer Planlama Rehberi</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/benden-ne-olur"  >
+                                                <span>Benden Ne Olur? (Bölüm Rehberi)</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/ozgecmis-hazirlama-ve-mulakat-becerileri"  >
+                                                <span>Özgeçmiş ve Mülakat Becerileri</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/kariyer-danismanlari"  >
+                                                <span>Kariyer Danışmanlığı</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/kariyer-toplulugu"  >
+                                                <span>Kariyer Topluluğu</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                                                                    <div class="v2-nav__item" data-nav-group>
+                        <button class="v2-nav__link " type="button" aria-expanded="false" aria-controls="v2Mega3" data-nav-toggle>
+                            Mezunlar
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <div class="v2-mega" id="v2Mega3" hidden data-nav-panel>
+                            <div class="v2-container v2-mega__inner">
+                                <div>
+                                    <p class="v2-mega__title">Mezunlar</p>
+                                                                            <p class="v2-mega__desc">Mezun hizmetleri, mezun kartı ve mezunlarımızın hikâyeleri.</p>
+                                                                    </div>
+                                <ul class="v2-mega__links">
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/mezunlarimizdan"  >
+                                                <span>Mezunlarımızdan</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/mezun-oluyorum"  >
+                                                <span>Mezun Oluyorum</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="https://mezun.kapadokya.edu.tr/mezuniyet-torenleri"   target="_blank" rel="noopener" >
+                                                <span>Mezuniyet Törenleri<span class="v2-sr-only"> (yeni sekmede açılır)</span></span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezunlar-dernegi"   target="_blank" rel="noopener" >
+                                                <span>Mezunlar Derneği<span class="v2-sr-only"> (yeni sekmede açılır)</span></span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezun-bilgi-sistemi"   target="_blank" rel="noopener" >
+                                                <span>Mezun Bilgi Sistemi<span class="v2-sr-only"> (yeni sekmede açılır)</span></span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="https://ogek.kapadokya.edu.tr/ogrenci/kun-mobil/"   target="_blank" rel="noopener" >
+                                                <span>Mezun Kart<span class="v2-sr-only"> (yeni sekmede açılır)</span></span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="https://kapadokya.edu.tr/kunkart"   target="_blank" rel="noopener" >
+                                                <span>KÜN Kart<span class="v2-sr-only"> (yeni sekmede açılır)</span></span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                                                                    <div class="v2-nav__item" data-nav-group>
+                        <button class="v2-nav__link " type="button" aria-expanded="false" aria-controls="v2Mega4" data-nav-toggle>
+                            Kurumsal
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <div class="v2-mega" id="v2Mega4" hidden data-nav-panel>
+                            <div class="v2-container v2-mega__inner">
+                                <div>
+                                    <p class="v2-mega__title">Kurumsal</p>
+                                                                            <p class="v2-mega__desc">Ofisimiz, çalışma esaslarımız ve iletişim bilgilerimiz.</p>
+                                                                    </div>
+                                <ul class="v2-mega__links">
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/hakkimizda"  >
+                                                <span>Hakkımızda</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/calisma-esaslarimiz"  >
+                                                <span>Çalışma Esaslarımız</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/sikca-sorulan-sorular"  >
+                                                <span>Sıkça Sorulan Sorular</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                            <li>
+                                            <a href="/kariyer-onizleme-1/iletisim"  >
+                                                <span>İletişim</span>
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+                                            </a>
+                                        </li>
+                                                                    </ul>
+                            </div>
+                        </div>
+                    </div>
+                                    </nav>
+
+        <div class="v2-header__actions">
+            <button type="button" class="v2-search-trigger" data-search-open aria-haspopup="dialog" aria-controls="v2Spotlight" aria-keyshortcuts="Meta+K Control+K">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <span class="v2-search-trigger__label">Ara</span>
+                <kbd data-shortcut-label>⌘K</kbd>
+            </button>
+            <a href="/kariyer-onizleme-1/is-ilanlari" class="v2-btn v2-header__cta">İlanlar</a>
+            <button type="button" class="v2-menu-btn" aria-expanded="false" aria-controls="v2Drawer" data-drawer-open>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+                <span class="v2-sr-only">Menüyü aç</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<div class="v2-drawer" id="v2Drawer" role="dialog" aria-modal="true" aria-label="Site menüsü" hidden data-drawer>
+    <div class="v2-container v2-drawer__bar">
+        <a href="/kariyer-onizleme-1" class="v2-brand" aria-label="Ana sayfa">
+            <img class="v2-brand__logo" src="/kariyer-onizleme-1/brand/kun-yatay-logo.png" alt="" width="119" height="34">
+            <span class="v2-brand__unit">Kariyer</span>
+        </a>
+        <button type="button" class="v2-menu-btn" data-drawer-close>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            <span class="v2-sr-only">Menüyü kapat</span>
+        </button>
+    </div>
+    <div class="v2-drawer__body">
+        <nav class="v2-container" aria-label="Mobil menü">
+                                                <div class="v2-drawer__group">
+                        <button type="button" class="v2-drawer__toggle" aria-expanded="false" aria-controls="v2DrawerGroup0" data-disclosure>
+                            Fırsatlar <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <ul class="v2-drawer__sub" id="v2DrawerGroup0" hidden>
+                                                            <li><a href="/kariyer-onizleme-1/is-ilanlari"  >İş İlanları</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/staj-ilanlari"  >Staj İlanları</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/duyurular"  >Duyurular ve Fırsatlar</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi"  >Yetenek Kapısı</a></li>
+                                                    </ul>
+                    </div>
+                                                                <a href="/kariyer-onizleme-1/kariyer-etkinlikleri" class="v2-drawer__link"  >Etkinlikler</a>
+                                                                <div class="v2-drawer__group">
+                        <button type="button" class="v2-drawer__toggle" aria-expanded="false" aria-controls="v2DrawerGroup2" data-disclosure>
+                            Kariyer Rehberi <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <ul class="v2-drawer__sub" id="v2DrawerGroup2" hidden>
+                                                            <li><a href="/kariyer-onizleme-1/kariyer-rehberi"  >Kariyer Planlama Rehberi</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/benden-ne-olur"  >Benden Ne Olur? (Bölüm Rehberi)</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/ozgecmis-hazirlama-ve-mulakat-becerileri"  >Özgeçmiş ve Mülakat Becerileri</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/kariyer-danismanlari"  >Kariyer Danışmanlığı</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/kariyer-toplulugu"  >Kariyer Topluluğu</a></li>
+                                                    </ul>
+                    </div>
+                                                                <div class="v2-drawer__group">
+                        <button type="button" class="v2-drawer__toggle" aria-expanded="false" aria-controls="v2DrawerGroup3" data-disclosure>
+                            Mezunlar <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <ul class="v2-drawer__sub" id="v2DrawerGroup3" hidden>
+                                                            <li><a href="/kariyer-onizleme-1/mezunlarimizdan"  >Mezunlarımızdan</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/mezun-oluyorum"  >Mezun Oluyorum</a></li>
+                                                            <li><a href="https://mezun.kapadokya.edu.tr/mezuniyet-torenleri"   target="_blank" rel="noopener" >Mezuniyet Törenleri<span class="v2-sr-only"> (yeni sekmede açılır)</span></a></li>
+                                                            <li><a href="https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezunlar-dernegi"   target="_blank" rel="noopener" >Mezunlar Derneği<span class="v2-sr-only"> (yeni sekmede açılır)</span></a></li>
+                                                            <li><a href="https://mezun.kapadokya.edu.tr/mezun-iliskileri/mezun-bilgi-sistemi"   target="_blank" rel="noopener" >Mezun Bilgi Sistemi<span class="v2-sr-only"> (yeni sekmede açılır)</span></a></li>
+                                                            <li><a href="https://ogek.kapadokya.edu.tr/ogrenci/kun-mobil/"   target="_blank" rel="noopener" >Mezun Kart<span class="v2-sr-only"> (yeni sekmede açılır)</span></a></li>
+                                                            <li><a href="https://kapadokya.edu.tr/kunkart"   target="_blank" rel="noopener" >KÜN Kart<span class="v2-sr-only"> (yeni sekmede açılır)</span></a></li>
+                                                    </ul>
+                    </div>
+                                                                <div class="v2-drawer__group">
+                        <button type="button" class="v2-drawer__toggle" aria-expanded="false" aria-controls="v2DrawerGroup4" data-disclosure>
+                            Kurumsal <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><polyline points="6 9 12 15 18 9"/></svg>
+                        </button>
+                        <ul class="v2-drawer__sub" id="v2DrawerGroup4" hidden>
+                                                            <li><a href="/kariyer-onizleme-1/hakkimizda"  >Hakkımızda</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/calisma-esaslarimiz"  >Çalışma Esaslarımız</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/sikca-sorulan-sorular"  >Sıkça Sorulan Sorular</a></li>
+                                                            <li><a href="/kariyer-onizleme-1/iletisim"  >İletişim</a></li>
+                                                    </ul>
+                    </div>
+                                        <div class="v2-drawer__foot">
+                <a href="/kariyer-onizleme-1/is-ilanlari" class="v2-btn v2-btn--lg v2-btn--block">İş ve staj ilanları</a>
+                <button type="button" class="v2-btn v2-btn--secondary v2-btn--lg v2-btn--block" data-search-open aria-haspopup="dialog" aria-controls="v2Spotlight">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+ Sitede ara
+                </button>
+            </div>
+        </nav>
+    </div>
+</div>
+
+    <main id="main" tabindex="-1">
+        
+            <header class="v2-article-hero">
+        <div class="v2-container v2-article-hero__inner">
+            <nav class="v2-breadcrumb" aria-label="Sayfa konumu">
+                <ol>
+                    <li><a href="/kariyer-onizleme-1">Ana Sayfa</a></li>
+                    <li><a href="/kariyer-onizleme-1/is-ilanlari">İş İlanları</a></li>
+                    <li><span aria-current="page">ENPower Your Energy Shape The Future</span></li>
+                </ol>
+            </nav>
+            <div class="v2-article-hero__meta">
+                <span class="v2-kind v2-kind--job">İş İlanı</span>
+                            </div>
+            <h1 class="v2-h1 v2-article-hero__title">ENPower Your Energy Shape The Future</h1>
+                    </div>
+    </header>
+
+    <div class="v2-container">
+        <div class="v2-article">
+            <div>
+                                                    <figure class="v2-poster" style="margin-bottom: var(--space-10)">
+                        <img src="/kariyer-onizleme-1/storage/uploads/2026/06/8105_20260520135456.jpg" alt="ENPower Your Energy Shape The Future"  width="1080" height="616" >
+                    </figure>
+                                <h2 class="v2-h3" style="margin-bottom: var(--space-6)">İlan detayları</h2>
+                <div class="v2-prose"><p><strong>Who We Are</strong></p>
+
+
+
+<p>The Path to the Future is with Enerjisa! Are you ready to empower it with us?</p>
+
+
+
+<p>We work in line with our vision of a sustainable energy world for all and we accelerate sustainable energy transformation by providing the infrastructure and services required for the future.</p>
+
+
+
+<p>We focus on creating value both for our employees and society at each step we take to succeed today and in the future.</p>
+
+
+
+<p>As the agile and innovative energy company of Türkiye, we focus on people and build all our activities on the values of integrity, passion, courage, continuous development, and engagement.</p>
+
+
+
+<p>At Enerjisa, we adopt an approach that embraces differences and includes everyone, and we believe that the diversity in our work environment is enriching.</p>
+
+
+
+<p>We ensure that all our candidates are evaluated in an equal and fair manner, and we conduct our recruitment processes with a philosophy devoid of prejudices.</p>
+
+
+
+<p><strong>Introducing ENPower</strong></p>
+
+
+
+<p><strong>ENPower </strong>is a Young Talent Recruitment Program designed to shape the future leaders of the energy sector.</p>
+
+
+
+<p>Bringing together Enerjisa’s young talent initiatives under one structure,<strong> ENPower</strong> is designed to offer a holistic development journey. Throughout the program, participants gain end-to-end visibility into departmental operations and workflows, while engaging directly with senior leaders to experience and internalize our leadership culture.</p>
+
+
+
+<p>If you are eager to build a career in departments below and passionate about;</p>
+
+
+
+<ul>
+<li>Diving deep into the world of <strong>Finance</strong>,</li>
+
+
+
+<li>Exploring the depths of digitalization in <strong>Information Technologies</strong>,</li>
+
+
+
+<li>Contributing the future of the world and <strong>Sustainability</strong> in energy,</li>
+
+
+
+<li>Growing in <strong>Strategy &amp; Business Development</strong>,</li>
+
+
+
+<li>Gaining hands on experience in <strong>Supply Chain</strong>,</li>
+
+
+
+<li>Understanding and shaping <strong>People &amp; Culture</strong> practices,</li>
+
+
+
+<li>Or pursuing a path in <strong>Legal</strong>.</li>
+</ul>
+
+
+
+<p><strong>ENPower</strong> is your place to start.</p>
+
+
+
+<p>*Finance &amp; Legal X is a brand of the <strong>ENPower</strong> Young Talent Recruitment Program.</p>
+
+
+
+<p><strong>What’s in it for you as an ENPower</strong></p>
+
+
+
+<p><strong>Rotation Program: </strong>Gain invaluable experience with our 18-month rotation plan.</p>
+
+
+
+<p>Our program offers a unique rotational experience spanning 18 months, allowing participants to explore different business functions and develop a well-rounded perspective. Through structured rotations, participants will:</p>
+
+
+
+<ul>
+<li><strong>Explore Diversity: </strong>Gain exposure to different departments and business units, expanding your knowledge and skill set.</li>
+
+
+
+<li><strong>Drive Development: </strong>Assess their progress after each rotation, receiving tailored feedback to enhance their capabilities and leadership potential.</li>
+</ul>
+
+
+
+<p><strong>Gain Hands-On Experience: </strong>Engage in practical assignments and strategic projects.</p>
+
+
+
+<ul>
+<li><strong>Orientation:</strong> Start your journey with a comprehensive onboarding experience designed to help you adapt quickly.</li>
+
+
+
+<li><strong>Training &amp; Development: </strong>Enhance your skills with tailored technical and power skill training.</li>
+
+
+
+<li><strong>Shadowing: </strong>Spend a day with senior leaders, observing their workflows, decisions and leadership in action.</li>
+
+
+
+<li><strong>Mentorship: </strong>Get paired with experienced mentors of Enerjisa to support your development and career journey.</li>
+
+
+
+<li><strong>Inspiring Meetings: </strong>Engage with C-Level executives, and dive deep into the energy sector with exclusive webinars.</li>
+</ul>
+
+
+
+<p><strong>Privileges of being an ENPower</strong></p>
+
+
+
+<ul>
+<li>Hybrid work model supported by ergonomics and communication support,</li>
+
+
+
+<li>Flexible working hours,</li>
+
+
+
+<li>Extensive private health, and life insurances &amp; company-supported Private Pension Insurance,</li>
+
+
+
+<li>Leave package including 5-Day Welcome Leave, Birthday and Extended Parental Leaves,</li>
+
+
+
+<li>Employee support programs (Meditopia),</li>
+
+
+
+<li>Sport &amp; Hobby Clubs,</li>
+
+
+
+<li>Social spaces &amp; gaming rooms designed for employee well-being and engagement.</li>
+</ul>
+
+
+
+<p><strong>What We Expect</strong></p>
+
+
+
+<ul>
+<li>Bachelor’s or Master’s degree in Engineering Faculties, Faculty of Economics &amp; Administrative Sciences, Law, Physical Sciences, Social Sciences or relevant fields,</li>
+
+
+
+<li>Fresh graduate (2026 summer) or 1–3 years of experience,</li>
+
+
+
+<li>Strong interest in multi-functional career paths,</li>
+
+
+
+<li>Fluent English,</li>
+
+
+
+<li>Ability to work in İstanbul or Ankara,</li>
+
+
+
+<li>Strong problem-solving and teamwork skills,</li>
+
+
+
+<li>Availability to travel based on business needs.</li>
+</ul>
+
+
+
+<p>For application: <a href="https://www.youthall.com/" rel="noopener noreferrer">https://www.youthall.com/</a></p></div>
+
+                                                    <h2 class="v2-h3" style="margin: var(--space-16) 0 var(--space-6)">Özet bilgiler</h2>
+                    <dl class="v2-facts">
+                                                    <div><dt>Yayın tarihi</dt><dd>22 Haziran 2026</dd></div>
+                                            </dl>
+                            </div>
+
+            <aside class="v2-aside v2-aside--sticky" id="basvuru" aria-label="Başvuru">
+                <div class="v2-panel">
+                    <p class="v2-panel__label">Başvuru</p>
+                    <p class="v2-panel__value">Açık</p>
+                                                                <p class="v2-panel__note">Başvuru bilgileri ilan metninde yer almaktadır.</p>
+                                    </div>
+                <div class="v2-panel v2-panel--surface">
+                    <h2>Sorunuz mu var?</h2>
+                                            <p class="v2-panel__note"><a class="v2-link" href="mailto:kariyer@kapadokya.edu.tr">kariyer@<wbr>kapadokya.edu.tr</a></p>
+                                        <a href="/kariyer-onizleme-1/kariyer-danismanlari" class="v2-link">Kariyer danışmanlarımız <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+</a>
+                </div>
+                <div>
+    <p class="v2-panel__label">Paylaş</p>
+    <div class="v2-share">
+        <a href="https://www.linkedin.com/sharing/share-offsite/?url=http%3A%2F%2F127.0.0.1%3A8101%2Fis-ilanlari%2Fenpower-your-energy-shape-the-future" target="_blank" rel="noopener" data-track-external>LinkedIn<span class="v2-sr-only"> (yeni sekmede açılır)</span></a>
+        <a href="https://x.com/intent/post?url=http%3A%2F%2F127.0.0.1%3A8101%2Fis-ilanlari%2Fenpower-your-energy-shape-the-future&amp;text=ENPower%20Your%20Energy%20Shape%20The%20Future" target="_blank" rel="noopener" data-track-external>X<span class="v2-sr-only"> (yeni sekmede açılır)</span></a>
+        <a href="https://wa.me/?text=ENPower%20Your%20Energy%20Shape%20The%20Future%20http%3A%2F%2F127.0.0.1%3A8101%2Fis-ilanlari%2Fenpower-your-energy-shape-the-future" target="_blank" rel="noopener" data-track-external>WhatsApp<span class="v2-sr-only"> (yeni sekmede açılır)</span></a>
+        <a href="mailto:?subject=ENPower%20Your%20Energy%20Shape%20The%20Future&amp;body=http%3A%2F%2F127.0.0.1%3A8101%2Fis-ilanlari%2Fenpower-your-energy-shape-the-future">E-posta</a>
+    </div>
+</div>
+            </aside>
+        </div>
+    </div>
+
+    
+            <section class="v2-section v2-surface" aria-labelledby="similarTitle">
+            <div class="v2-container">
+                <h2 class="v2-h2" id="similarTitle" style="margin-bottom: var(--space-10)">Benzer ilanlar</h2>
+                <ul class="v2-rows" role="list">
+                                            <li class="v2-row v2-stretch">
+    <div class="v2-row__main">
+                <h3 class="v2-row__title"><a class="v2-stretch__link" href="/kariyer-onizleme-1/is-ilanlari/wiserise-dijital-pazarlama-uzman-yardimcisi">Wise&amp;Rise Dijital Pazarlama Uzman Yardımcısı</a></h3>
+                    </div>
+    <div class="v2-row__side">
+                    <span>Yayın</span>
+            <time class="v2-row__date" datetime="2026-08-12">12 Ağu 2026</time>
+                    </div>
+    <span class="v2-row__go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+</span>
+</li>
+                                            <li class="v2-row v2-stretch">
+    <div class="v2-row__main">
+                <h3 class="v2-row__title"><a class="v2-stretch__link" href="/kariyer-onizleme-1/is-ilanlari/nigde-ozel-umut-diyaliz-merkezi-personel-alimi">Niğde Özel Umut Diyaliz Merkezi Personel Alımı</a></h3>
+                    </div>
+    <div class="v2-row__side">
+                    <span>Yayın</span>
+            <time class="v2-row__date" datetime="2026-07-31">31 Tem 2026</time>
+                    </div>
+    <span class="v2-row__go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+</span>
+</li>
+                                            <li class="v2-row v2-stretch">
+    <div class="v2-row__main">
+                <h3 class="v2-row__title"><a class="v2-stretch__link" href="/kariyer-onizleme-1/is-ilanlari/anadolu-sigorta-mufettis-yardimcisi-ilani">Anadolu Sigorta Müfettiş Yardımcısı İlanı!</a></h3>
+                    </div>
+    <div class="v2-row__side">
+                    <span>Yayın</span>
+            <time class="v2-row__date" datetime="2026-07-04">04 Tem 2026</time>
+                    </div>
+    <span class="v2-row__go" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M14.877 18.359l5.657-5.657a1 1 0 0 0 0-1.414l-5.657-5.657a1 1 0 0 0-1.414 1.414l3.95 3.95H4.17a1 1 0 0 0 0 2h13.243l-3.95 3.95a1 1 0 0 0 1.414 1.414z" fill="currentColor" stroke="none"/></svg>
+</span>
+</li>
+                                    </ul>
+            </div>
+        </section>
+        </main>
+
+    <footer class="v2-footer v2-on-dark" id="footer">
+    <div class="v2-container">
+        <div class="v2-footer__top">
+            <div>
+                <a href="/kariyer-onizleme-1" class="v2-footer__brand v2-brand" aria-label="Kapadokya Üniversitesi Kariyer — Ana sayfa">
+                    <img class="v2-brand__logo" src="/kariyer-onizleme-1/brand/kun-yatay-logo.png" alt="" width="140" height="40" loading="lazy">
+                </a>
+                <p class="v2-footer__office">Kariyer Yönetimi ve Mezun İlişkileri Ofisi</p>
+            </div>
+
+            <div class="v2-footer__cols">
+                                    <nav aria-labelledby="v2FooterExplore">
+                        <h2 class="v2-footer__heading" id="v2FooterExplore">Keşfet</h2>
+                        <ul class="v2-footer__list">
+                                                            <li><a href="/kariyer-onizleme-1/is-ilanlari" >İş İlanları</a></li>                                                            <li><a href="/kariyer-onizleme-1/staj-ilanlari" >Staj İlanları</a></li>                                                            <li><a href="/kariyer-onizleme-1/kariyer-etkinlikleri" >Kariyer Etkinlikleri</a></li>                                                            <li><a href="/kariyer-onizleme-1/duyurular" >Duyurular</a></li>                                                            <li><a href="/kariyer-onizleme-1/kariyer-rehberi" >Kariyer Rehberi</a></li>                                                            <li><a href="/kariyer-onizleme-1/benden-ne-olur" >Benden Ne Olur?</a></li>                                                            <li><a href="/kariyer-onizleme-1/mezunlarimizdan" >Mezunlarımızdan</a></li>                                                            <li><a href="/kariyer-onizleme-1/site-haritasi" >Site Haritası</a></li>                                                    </ul>
+                    </nav>
+                                                    <nav aria-labelledby="v2FooterServices">
+                        <h2 class="v2-footer__heading" id="v2FooterServices">Hizmetler</h2>
+                        <ul class="v2-footer__list">
+                                                            <li><a href="https://mezun.kapadokya.edu.tr/mezun-iliskileri/kunkart"  target="_blank" rel="noopener" >Mezun Kartı</a></li>                                                            <li><a href="/kariyer-onizleme-1/sikca-sorulan-sorular" >SSS</a></li>                                                            <li><a href="/kariyer-onizleme-1/iletisim" >İletişim</a></li>                                                    </ul>
+                    </nav>
+                                <div>
+                    <h2 class="v2-footer__heading">İletişim</h2>
+                    <address class="v2-footer__contact">
+                        <p>Mustafapaşa Yerleşkesi, 50420 - Mustafapaşa, Ürgüp / Nevşehir</p>                        <a href="tel:+903843535009">(384) 353 5009</a>                        <a href="mailto:kariyer@kapadokya.edu.tr">kariyer@kapadokya.edu.tr</a><a href="mailto:mezun@kapadokya.edu.tr">mezun@kapadokya.edu.tr</a>                    </address>
+                                            <div class="v2-footer__social">
+                            <span class="v2-footer__social-label">Kariyer Ofisi</span>
+                            <span class="v2-footer__social-icons">
+                                                                    <a href="https://x.com/kunkariyer" target="_blank" rel="noopener" aria-label="Kariyer Ofisi X hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://www.linkedin.com/showcase/k%C3%BCn-kariyer/" target="_blank" rel="noopener" aria-label="Kariyer Ofisi LinkedIn hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://www.instagram.com/kunkariyer/" target="_blank" rel="noopener" aria-label="Kariyer Ofisi Instagram hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                            </span>
+                        </div>
+                                            <div class="v2-footer__social">
+                            <span class="v2-footer__social-label">Kapadokya Üniversitesi</span>
+                            <span class="v2-footer__social-icons">
+                                                                    <a href="https://www.facebook.com/KapadokyaUniversitesi" target="_blank" rel="noopener" aria-label="Kapadokya Üniversitesi Facebook hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://twitter.com/KapadokyaUniv" target="_blank" rel="noopener" aria-label="Kapadokya Üniversitesi X hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://www.linkedin.com/school/15129786" target="_blank" rel="noopener" aria-label="Kapadokya Üniversitesi LinkedIn hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://www.youtube.com/Kapadokya%C3%9Cniversitesi" target="_blank" rel="noopener" aria-label="Kapadokya Üniversitesi YouTube hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                                    <a href="https://www.instagram.com/kapadokyauniversitesi" target="_blank" rel="noopener" aria-label="Kapadokya Üniversitesi Instagram hesabı (yeni sekmede açılır)" data-track-external><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" fill="currentColor" stroke="none"/></svg>
+</a>
+                                                            </span>
+                        </div>
+                                    </div>
+            </div>
+        </div>
+        <div class="v2-footer__bottom">
+            <span>&copy; 2026 Kapadokya Üniversitesi. Tüm hakları saklıdır.</span>
+            <a href="/kariyer-onizleme-1/site-haritasi">Site haritası</a>
+        </div>
+    </div>
+</footer>
+
+    <div class="v2-spot" id="v2Spotlight" role="dialog" aria-modal="true" aria-labelledby="v2SpotLabel" hidden data-spotlight data-suggest-url="/kariyer-onizleme-1/arama/oneriler">
+    <div class="v2-spot__panel">
+        <h2 class="v2-sr-only" id="v2SpotLabel">Sitede ara</h2>
+        <form class="v2-spot__bar" action="/kariyer-onizleme-1/arama" method="get" role="search">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label class="v2-sr-only" for="v2SpotInput">İlan, etkinlik, duyuru, rehber veya sayfa ara</label>
+            <input id="v2SpotInput" type="search" name="q" placeholder="İlan, etkinlik, rehber ara" minlength="2" autocomplete="off" spellcheck="false"
+                role="combobox" aria-expanded="true" aria-controls="v2SpotList" aria-autocomplete="list" aria-describedby="v2SpotScope">
+            <button type="button" class="v2-spot__close" data-search-close>Kapat <span class="v2-sr-only">(Esc)</span></button>
+        </form>
+        <p class="v2-spot__scope" id="v2SpotScope" data-spot-scope>Kapsam: iş ve staj ilanları, etkinlikler, duyurular, bölüm rehberleri ve sayfalar</p>
+        <div class="v2-spot__body">
+            <ul class="v2-spot__list" id="v2SpotList" role="listbox" aria-label="Arama önerileri" data-spot-list>
+                <li class="v2-spot__head" role="presentation">Hızlı erişim</li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ0" href="/kariyer-onizleme-1/is-ilanlari" aria-selected="false"><span class="v2-spot__title">İş ilanları</span><span class="v2-spot__meta">Liste</span></a></li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ1" href="/kariyer-onizleme-1/staj-ilanlari" aria-selected="false"><span class="v2-spot__title">Staj ilanları</span><span class="v2-spot__meta">Liste</span></a></li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ2" href="/kariyer-onizleme-1/kariyer-etkinlikleri" aria-selected="false"><span class="v2-spot__title">Kariyer etkinlikleri</span><span class="v2-spot__meta">Liste</span></a></li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ3" href="/kariyer-onizleme-1/duyurular" aria-selected="false"><span class="v2-spot__title">Duyurular ve fırsatlar</span><span class="v2-spot__meta">Liste</span></a></li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ4" href="/kariyer-onizleme-1/benden-ne-olur" aria-selected="false"><span class="v2-spot__title">Benden Ne Olur? — bölüm rehberleri</span><span class="v2-spot__meta">Rehber</span></a></li>
+                                    <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotQ5" href="/kariyer-onizleme-1/kariyer-rehberi" aria-selected="false"><span class="v2-spot__title">Kariyer planlama rehberi</span><span class="v2-spot__meta">Rehber</span></a></li>
+                                                    <li class="v2-spot__head" role="presentation">Sık ziyaret edilen sayfalar</li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP0" href="/kariyer-onizleme-1/cumhurbaskanligi-insan-kaynaklari-ofisinin-dijital-platformu-yetenek-kapisi" aria-selected="false"><span class="v2-spot__title">Yetenek Kapısı</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP1" href="/kariyer-onizleme-1/iletisim" aria-selected="false"><span class="v2-spot__title">İletişim</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP2" href="/kariyer-onizleme-1/kariyer-danismanlari" aria-selected="false"><span class="v2-spot__title">Kariyer Danışmanlığı</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP3" href="/kariyer-onizleme-1/mezun-karti" aria-selected="false"><span class="v2-spot__title">Mezun Kartı</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP4" href="/kariyer-onizleme-1/ozgecmis-hazirlama-ve-mulakat-becerileri" aria-selected="false"><span class="v2-spot__title">Özgeçmiş ve Mülakat</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                            <li role="presentation"><a class="v2-spot__item" role="option" id="v2SpotP5" href="/kariyer-onizleme-1/sikca-sorulan-sorular" aria-selected="false"><span class="v2-spot__title">Sıkça Sorulan Sorular</span><span class="v2-spot__meta">Sayfa</span></a></li>
+                                                </ul>
+        </div>
+        <p class="v2-sr-only" role="status" aria-live="polite" data-spot-status></p>
+        <div class="v2-spot__foot" aria-hidden="true">
+            <span><kbd>↑</kbd><kbd>↓</kbd>gezin</span>
+            <span><kbd>↵</kbd>aç</span>
+            <span><kbd>esc</kbd>kapat</span>
+        </div>
+    </div>
+</div>
+
+    <link rel="modulepreload" as="script" href="/kariyer-onizleme-1/build/assets/site-BeaRxBmS.js" /><link rel="modulepreload" as="script" href="/kariyer-onizleme-1/build/assets/preload-helper-Cwmi1B0x.js" /><script type="module" src="/kariyer-onizleme-1/build/assets/site-BeaRxBmS.js"></script>    </body>
+</html>
